@@ -20,3 +20,10 @@ October 15, 2026: <br>
 <br>
 October 26, 2026: <br>
 **• Fixed Minecraft 26.2**
+<br>
+<br>
+<br>
+December 8, 2026: <br>
+**• New BloxTube V2 (It's AI Just A Fun App Idea)**
+**• Minecraft 26.2 Fixed AGAIN IN ESM EDITION!**
+
