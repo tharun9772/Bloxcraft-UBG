@@ -1,0 +1,32 @@
+  .marquee-container {
+    width: 100%;
+    height: 1.5in;
+    background-color: #0A0B12;
+    color: #5555FF;
+    overflow: hidden;
+    white-space: nowrap;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    font-family: "Comic Sans MS", "Comic Sans", cursive; 
+    font-size: 80px;
+  }
+  
+  .marquee-content {
+    display: inline-block;
+    white-space: nowrap;
+    animation: marquee 15s linear infinite; 
+  }
+  
+  .marquee-container:hover .marquee-content {
+    animation-play-state: paused;
+  }
+  
+  @keyframes marquee {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+  
+  .marquee-item {
+    padding-right: 80px;
+  }
