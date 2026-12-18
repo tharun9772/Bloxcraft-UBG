@@ -559,6 +559,22 @@ const CONSTANT_MAX_INT = 2147483647;
         </a>
         <h2>By using this site, you agree to the <a href="/terms" target="_blank" >Terms Of Service</a> and <a href="/privacy-policy" target="_blank">Privacy Policy</a></h2>
       </div>
+      <div class="marquee-container">
+  <div class="marquee-content">
+    <span class="marquee-item">Bloxcraft UBG</span>
+    <span class="marquee-item">Bloxcraft UBG</span>
+    <span class="marquee-item">Bloxcraft UBG</span>
+    <span class="marquee-item">Bloxcraft UBG</span>
+    <span class="marquee-item">Bloxcraft UBG</span>
+    <span class="marquee-item">Bloxcraft UBG</span>
+    <span class="marquee-item">Bloxcraft UBG</span>
+    <span class="marquee-item">Bloxcraft UBG</span>
+    <span class="marquee-item">Bloxcraft UBG</span>
+    <span class="marquee-item">Bloxcraft UBG</span>
+    <span class="marquee-item">Bloxcraft UBG</span>
+    <span class="marquee-item">Bloxcraft UBG</span>
+  </div>
+</div>
     </div>
 
     <iframe id="contentFrame"></iframe>
