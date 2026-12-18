@@ -2,6 +2,7 @@
 const _0x4f22 = ["\x64\x65\x62\x75\x67", "\x69\x6E\x69\x74"];
 const UI_THEME_MODE_DEFAULT = 'light';
 const UI_THEME_MODE_DARK = 'dark';
+const BLOXCRAFT_UBG_VARUBLE = 'tkn39gfh30rhf8394fhfu34f34f34f34f34f43f34f34ufb34iuf34ofoefobfiu34fiewcij3hfi3eifh3irfg45iyg478534534947375793'
 const UI_THEME_MODE_AUTO = 'system';
 const UI_URL_IFRAME = 'iframe';
 const UI_ELEMENT_MIN_WIDTH_PIXELS = 0;
