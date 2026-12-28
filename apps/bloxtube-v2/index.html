@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Loading BloxTube V2...</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0f1115;
+      color: #e6e8ec;
+      display: grid;
+      place-items: center;
+      min-height: 100vh;
+    }
+    .box {
+      max-width: 520px;
+      width: calc(100% - 2rem);
+      padding: 1.5rem;
+      border-radius: 12px;
+      background: #181b22;
+      border: 1px solid #2a2f3a;
+    }
+    h1 {
+      font-size: 1.1rem;
+      margin: 0 0 0.75rem;
+    }
+    ul {
+      margin: 0;
+      padding-left: 1.2rem;
+      font-size: 0.9rem;
+      line-height: 1.6;
+      color: #aab1bf;
+    }
+    .ok { color: #5ce68a; }
+    .fail { color: #ff6b6b; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1 id="status">Loading BloxTube V2...</h1>
+    <ul id="log"></ul>
+  </div>
+
+  <script>
+    (async () => {
+      const REQUIRED_TITLE = "<title>BloxTube V2</title>";
+
+      const SOURCES = [
+        "https://cdn.jsdelivr.net/gh/tharun9772-gaming/BloxTube-Entertainment@main/index.html",
+        "https://raw.githack.com/tharun9772-gaming/BloxTube-Entertainment/main/index.html",
+        "https://cdn.statically.io/gh/tharun9772-gaming/BloxTube-Entertainment@main/index.html",
+        "https://esm.sh/gh/tharun9772-gaming/BloxTube-Entertainment@main/index.html?raw",
+        "https://raw.esm.sh/gh/tharun9772-gaming/BloxTube-Entertainment@main/index.html",
+        "https://esm.sh/gh/tharun9772-gaming/BloxTube-Entertainment@main/index.html"
+      ];
+
+      const statusEl = document.getElementById("status");
+      const logEl = document.getElementById("log");
+
+      const addLog = (text, cls = "") => {
+        const li = document.createElement("li");
+        li.textContent = text;
+        if (cls) li.className = cls;
+        logEl.appendChild(li);
+      };
+
+      for (const url of SOURCES) {
+        try {
+          const res = await fetch(url, { cache: "no-store" });
+          if (!res.ok) {
+            addLog(`Failed (${res.status}): ${url}`, "fail");
+            continue;
+          }
+
+          const html = await res.text();
+          if (!html.includes(REQUIRED_TITLE)) {
+            addLog(`Missing required title: ${url}`, "fail");
+            continue;
+          }
+
+          addLog(`Loaded: ${url}`, "ok");
+          document.open();
+          document.write(html);
+          document.close();
+          return;
+        } catch (err) {
+          addLog(`Error (${err.message}): ${url}`, "fail");
+        }
+      }
+
+      statusEl.textContent = "Failed to load BloxTube V2 from all sources.";
+    })();
+  </script>
+</body>
+</html>
