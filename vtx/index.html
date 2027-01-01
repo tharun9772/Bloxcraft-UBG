@@ -1,2 +1,189 @@
-Select
-vtx_b5d187626893587a6173t
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        :root {
+            --accent: #7c5cff;
+            --accent2: #441af0;
+            --accent3: #2fdcff;
+            --text: #cfd6ff;
+            --text-muted: #5d6793;
+            --bg-dark: #05060d;
+            --glow-purple: 0 0 15px rgba(124, 92, 255, 0.5);
+            --glow-cyan: 0 0 15px rgba(0, 102, 255, 0.5);
+            --text-glow-cyan: 0 0 10px rgba(47, 220, 255, 0.6);
+            --text-glow-purple: 0 0 10px rgba(124, 92, 255, 0.6);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: radial-gradient(circle at top, #0b0f2a, var(--bg-dark));
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            color: var(--text);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow: hidden;
+            line-height: 1.5;
+            padding: 20px;
+        }
+
+   
+        h1:first-of-type {
+            font-size: clamp(2.5rem, 5vw, 3.5rem);
+            font-weight: 800;
+            color: #fff;
+            text-shadow: var(--text-glow-purple);
+            letter-spacing: 1px;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+    
+        h1:not(:first-of-type) {
+            font-size: 14px;
+            color: var(--text-muted);
+            max-width: 650px;
+            opacity: 0.85;
+            line-height: 1.6;
+            font-weight: 500;
+            margin-top: 10px;
+            text-align: center;
+            letter-spacing: 0.5px;
+        }
+
+        .menu-container {
+            display: flex;
+            gap: 24px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-bottom: 50px;
+            z-index: 10;
+        }
+
+        .neon-btn {
+            position: relative;
+            text-decoration: none;
+            padding: 24px 40px;
+            background: linear-gradient(150deg, rgba(13, 16, 37, 0.95) 0%, rgba(5, 6, 13, 0.98) 100%);
+            border: 1px solid rgba(124, 92, 255, 0.3);
+            border-radius: 16px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6), 0 0 20px rgba(124, 92, 255, 0.05);
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+            font-weight: 800;
+            font-size: 1.2rem;
+            color: #fff;
+            letter-spacing: 0.5px;
+            cursor: pointer;
+        }
+
+        .neon-btn small {
+            font-size: 13px;
+            color: var(--text-muted);
+            font-weight: 500;
+            letter-spacing: 0;
+            transition: color 0.2s ease, text-shadow 0.2s ease;
+        }
+
+        .neon-btn:active {
+            transform: scale(0.95);
+        }
+
+
+        .option-a {
+            border-top: 3px solid var(--accent3);
+            border-color: rgba(47, 220, 255, 0.3);
+            border-top-color: var(--accent3);
+        }
+
+        .option-a:hover {
+            transform: translateY(-4px);
+            border-color: var(--accent3);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.7), var(--glow-cyan);
+        }
+
+        .option-a:hover small {
+            color: #fff;
+            text-shadow: var(--text-glow-cyan);
+        }
+
+   
+        .option-b {
+            border-top: 3px solid var(--accent);
+            border-color: rgba(124, 92, 255, 0.3);
+            border-top-color: var(--accent);
+        }
+
+        .option-b:hover {
+            transform: translateY(-4px);
+            border-color: var(--accent);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.7), var(--glow-purple);
+        }
+
+        .option-b:hover small {
+            color: #fff;
+            text-shadow: var(--text-glow-purple);
+        }
+    </style>
+</head>
+<body>
+    <h1>Select Chat</h1>
+    <div class="menu-container">
+<a href="https://vtx.chat/embed/vtx_b5d187626893587a6173" class="neon-btn option-a">
+            Vortex Chat Link
+        </a>
+        <a href="https://vortexos.net/embed/vtx_b5d187626893587a6173" class="neon-btn option-a">
+            Vortex Main Link
+        </a>
+        <a href="https://vtx.bloxcraft-ubg.workers.dev/embed/vtx_b5d187626893587a6173" class="neon-btn option-a">
+            Proxy Station #1
+        </a>
+        <a href="https://vtx.bloxcraft-studios.workers.dev/embed/vtx_b5d187626893587a6173" class="neon-btn option-a">
+            Cloudflare Workers #2
+        </a>
+        <a href="https://vtx.bloxcraft-start.workers.dev/embed/vtx_b5d187626893587a6173" class="neon-btn option-a">
+            Cloudflare Workers #3
+        </a>
+        <a href="https://vtx.bs-minecraft-pe.workers.dev/embed/vtx_b5d187626893587a6173" class="neon-btn option-a">
+            Cloudflare Workers #4
+        </a>
+        <a href="https://school-static.bs-bloxcraft.workers.dev/embed/vtx_b5d187626893587a6173" class="neon-btn option-a">
+            Cloudflare Workers #5
+        </a>
+        <a href="https://vortexos.global.ssl.fastly.net/embed/vtx_b5d187626893587a6173" class="neon-btn option-a">
+            Fastly Link
+        </a>
+        <a href="https://vortexos.net.cdn.cloudflare.net/embed/vtx_b5d187626893587a6173" class="neon-btn option-a">
+            Cloudflare Link #1
+        </a>
+        <a href="https://vtx.chat.cdn.cloudflare.net/embed/vtx_b5d187626893587a6173" class="neon-btn option-a">
+            Cloudflare Link #2
+        </a>
+        <a href="https://vortex.unblocked-games.workers.dev/embed/vtx_b5d187626893587a6173" class="neon-btn option-a">
+            Cloudflare Workers #6
+        </a>
+        <a href="https://vortexos.ubg-games.workers.dev/embed/vtx_b5d187626893587a6173" class="neon-btn option-a">
+            Cloudflare Workers #7
+        </a>
+        <a href="https://vtx-cdn.edu-cdn.workers.dev/embed/vtx_b5d187626893587a6173" class="neon-btn option-a">
+            Cloudflare Workers #8
+        </a>
+        <a href="/sail/embed#https://vtx.chat/embed/vtx_b5d187626893587a6173" class="neon-btn option-b">
+            Proxy
+            <small>(Maybe Good Option)</small>
+        </a>
+    </div>
+    <h1>Cloudflare Ones Are Broken 99% Of The Time Due To Rate Limits By Bots (Or Its Uou Guys)</h1>
+</body>
+</html>
